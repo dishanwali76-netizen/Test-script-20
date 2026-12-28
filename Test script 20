@@ -1,0 +1,15 @@
+-- create ScreenGui FIRST
+local gui=Instance.new("ScreenGui",G)
+gui.Name="ReaperHub"
+gui.ResetOnSpawn=false
+
+-- THEN the orb
+local orb=btn(gui,"R",0,56)
+orb.Size=UDim2.fromOffset(56,56)
+orb.Position=UDim2.new(0,22,.5,-28)
+orb.BackgroundColor3=dark
+orb.TextSize=23
+orb.ZIndex=10
+orb.Active=true
+corner(orb,99)
+stroke(orb,C,2)
